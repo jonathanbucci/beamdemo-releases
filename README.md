@@ -10,8 +10,9 @@ lighting demos and presentations.
 **[Get the latest release](../../releases/latest)** — installers for Windows,
 macOS, and Linux.
 
-BeamDemo requires a **license code** to activate. Don't have one yet? Contact the
-BeamDemo team.
+BeamDemo runs in **demo mode** with no license code — just download and open it to
+try it out. A license code unlocks the full app. Questions, or want a code? Email
+**beamdemo@jbp.design**.
 
 ## Choose your installer
 
@@ -51,4 +52,6 @@ Alpha builds are **not yet code-signed**, so your OS may warn you the first time
 ---
 
 This repository hosts **release binaries only** — BeamDemo's source code is private.
-© BeamDesk contributors.
+Questions? Email **beamdemo@jbp.design**.
+
+© 2026 Jonathan Bucci Productions, LLC.
